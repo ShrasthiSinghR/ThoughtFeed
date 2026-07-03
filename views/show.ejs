@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post in Detail</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Quora Posts</h1>
+        <a href="/posts" class="btn btn-outline">Back to Feed</a>
+    </div>
+
+    <div class="container">
+        <a href="/posts" class="back-link">&larr; Back to all posts</a>
+        <div class="detail-card">
+            <p class="post-id">Post ID: <%= post.id %></p>
+            <h3 class="user">@<%= post.username %></h3>
+            <p class="content"><%= post.content %></p>
+            <div class="card-actions">
+                <a href="/posts/<%= post.id %>/edit" class="btn-small btn-outline-small">Edit</a>
+                <form method="post" action="/posts/<%= post.id %>?_method=DELETE" class="inline-form">
+                    <button type="submit" class="btn-small btn-danger-small">Delete</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

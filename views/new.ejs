@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Quora Posts</h1>
+        <a href="/posts" class="btn btn-outline">Back to Feed</a>
+    </div>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Create a new post</h2>
+            <form method="post" action="/posts">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="e.g. shrasthi" name="username" required />
+
+                <label for="content">What's on your mind?</label>
+                <textarea id="content" placeholder="Write your post..." name="content" required></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">Submit Post</button>
+                    <a href="/posts" class="btn btn-outline">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

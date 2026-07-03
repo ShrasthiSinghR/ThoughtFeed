@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Quora Posts</h1>
+        <a href="/posts" class="btn btn-outline">Back to Feed</a>
+    </div>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Edit your post</h2>
+            <p class="post-id">Post ID: <%= post.id %></p>
+            <p class="post-id">Username: @<%= post.username %></p>
+
+            <form method="post" action="/posts/<%= post.id %>?_method=PATCH">
+                <label for="content">Content</label>
+                <textarea id="content" name="content" required><%= post.content %></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">Save Changes</button>
+                    <a href="/posts" class="btn btn-outline">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
